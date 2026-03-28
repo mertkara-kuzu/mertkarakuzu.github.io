@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mert Karakuzu — Founder, Estetica Istanbul</title>
+    <meta name="description" content="Mert Karakuzu — Founder &amp; CEO of Estetica Istanbul. Medical tourism, aesthetic surgery, Istanbul &amp; Calabria.">
+    <meta property="og:title" content="Mert Karakuzu">
+    <meta property="og:description" content="Founder &amp; CEO, Estetica Istanbul. Medical tourism between Turkey and Europe.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.mertkarakuzu.com">
+    <link rel="canonical" href="https://www.mertkarakuzu.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --bg-card: #111118;
+            --border: #1e1e2a;
+            --text: #e8e8ed;
+            --text-dim: #8888a0;
+            --accent: #c9a96e;
+            --accent-dim: rgba(201,169,110,0.12);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        a { color: var(--accent); text-decoration: none; transition: opacity 0.2s; }
+        a:hover { opacity: 0.8; }
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: rgba(10,10,15,0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+        }
+        nav .inner {
+            max-width: 1100px; margin: 0 auto;
+            display: flex; justify-content: space-between; align-items: center;
+            height: 60px;
+        }
+        nav .logo { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 0.02em; }
+        nav .links { display: flex; gap: 2rem; }
+        nav .links a { color: var(--text-dim); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; transition: color 0.2s; }
+        nav .links a:hover { color: var(--accent); opacity: 1; }
+        .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 6rem 2rem 4rem; position: relative; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse at 30% 20%, rgba(201,169,110,0.06) 0%, transparent 60%); pointer-events: none; }
+        .hero-content { max-width: 700px; text-align: center; }
+        .hero-label { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); background: var(--accent-dim); padding: 0.4rem 1.2rem; border-radius: 100px; margin-bottom: 2rem; }
+        h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.8rem, 6vw, 4.5rem); font-weight: 400; line-height: 1.15; margin-bottom: 1.5rem; }
+        h1 span { font-style: italic; color: var(--accent); }
+        .hero-sub { font-size: 1.1rem; color: var(--text-dim); max-width: 520px; margin: 0 auto 2.5rem; font-weight: 300; }
+        .hero-links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.8rem; border-radius: 6px; font-size: 0.85rem; font-weight: 500; transition: all 0.2s; }
+        .btn-primary { background: var(--accent); color: #0a0a0f; }
+        .btn-primary:hover { background: #d4b57a; opacity: 1; }
+        .btn-outline { border: 1px solid var(--border); color: var(--text-dim); }
+        .btn-outline:hover { border-color: var(--accent); color: var(--accent); opacity: 1; }
+        section { padding: 5rem 2rem; }
+        .container { max-width: 900px; margin: 0 auto; }
+        .section-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+        h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 400; margin-bottom: 1.5rem; line-height: 1.2; }
+        .lead { font-size: 1.05rem; color: var(--text-dim); font-weight: 300; }
+        #about { border-top: 1px solid var(--border); }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 2.5rem; }
+        .stat-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 1.8rem; }
+        .stat-num { font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--accent); margin-bottom: 0.3rem; }
+        .stat-label { font-size: 0.85rem; color: var(--text-dim); }
+        #journey { border-top: 1px solid var(--border); }
+        .timeline { margin-top: 2.5rem; }
+        .tl-item { display: grid; grid-template-columns: 100px 1fr; gap: 2rem; padding-bottom: 2.5rem; position: relative; }
+        .tl-item::before { content: ''; position: absolute; left: 108px; top: 8px; bottom: 0; width: 1px; background: var(--border); }
+        .tl-item:last-child::before { display: none; }
+        .tl-year { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--accent); padding-top: 2px; }
+        .tl-title { font-weight: 600; margin-bottom: 0.3rem; }
+        .tl-desc { font-size: 0.92rem; color: var(--text-dim); font-weight: 300; }
+        #press { border-top: 1px solid var(--border); }
+        .press-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 2rem; margin-top: 1.5rem; }
+        .press-source { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem; }
+        .press-title { font-size: 1.1rem; font-weight: 500; margin-bottom: 0.5rem; }
+        .press-excerpt { font-size: 0.92rem; color: var(--text-dim); font-weight: 300; }
+        #interests { border-top: 1px solid var(--border); }
+        .interest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem; }
+        .interest-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .interest-icon { font-size: 1.5rem; margin-bottom: 0.8rem; }
+        .interest-title { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.3rem; }
+        .interest-desc { font-size: 0.85rem; color: var(--text-dim); font-weight: 300; }
+        #contact { border-top: 1px solid var(--border); }
+        .contact-links { display: flex; gap: 1.5rem; margin-top: 2rem; flex-wrap: wrap; }
+        .contact-card { flex: 1; min-width: 200px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; transition: border-color 0.2s; }
+        .contact-card:hover { border-color: var(--accent); }
+        .contact-card .label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 0.5rem; }
+        .contact-card .value { font-weight: 500; }
+        footer { border-top: 1px solid var(--border); padding: 2.5rem 2rem; text-align: center; }
+        footer p { font-size: 0.8rem; color: var(--text-dim); }
+        @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } .interest-grid { grid-template-columns: 1fr; } .tl-item { grid-template-columns: 80px 1fr; gap: 1rem; } .tl-item::before { left: 88px; } nav .links { gap: 1rem; } nav .links a { font-size: 0.75rem; } }
+        @media (max-width: 480px) { nav .links { display: none; } }
+    </style>
+</head>
+<body>
+<nav>
+    <div class="inner">
+        <div class="logo">MK</div>
+        <div class="links">
+            <a href="#about">About</a>
+            <a href="#journey">Journey</a>
+            <a href="#press">Press</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-label">Istanbul &amp; Calabria</div>
+        <h1>Mert <span>Karakuzu</span></h1>
+        <p class="hero-sub">Founder &amp; CEO of Estetica Istanbul. Building the bridge between Turkey and Europe through premium medical tourism.</p>
+        <div class="hero-links">
+            <a href="https://estetica.istanbul" target="_blank" class="btn btn-primary">Estetica Istanbul</a>
+            <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+    </div>
+</section>
+<section id="about">
+    <div class="container">
+        <div class="section-label">About</div>
+        <h2>A decade between two worlds</h2>
+        <p class="lead">Born in 1990 in Malatya, Turkey. Educated at Kuleli Military High School and Ankara University's Faculty of Political Science (Mekteb-i Mülkiye), where I studied International Relations. I moved to Italy through the Erasmus programme in 2012, and earned a scholarship-funded MBA from the Università della Calabria in 2013.</p>
+        <p style="color: var(--text-dim); margin-top: 1rem; font-weight: 300;">Since 2015 I have been building commercial and cultural bridges between Turkey and Europe — starting with international sales, marketing, and trade consulting for Italian and Turkish firms across construction, machinery, automotive, and textiles. In 2017 I founded my own consultancy, <a href="https://www.italyadaticaret.com" target="_blank">italyadaticaret.com</a>, before pivoting to medical tourism and launching Estetica Istanbul.</p>
+        <p style="color: var(--text-dim); margin-top: 1rem; font-weight: 300;">Today, Estetica Istanbul is one of Istanbul's leading medical tourism agencies with over 15,000 aesthetic procedures organized. We do not compete on price — we compete on excellence, pairing world-class surgeons with a luxury patient experience for guests from across Europe and beyond. I speak Turkish, Italian, and English fluently, and I am actively studying Latin, French, Portuguese, and Spanish.</p>
+        <div class="about-grid">
+            <div class="stat-card"><div class="stat-num">15,000+</div><div class="stat-label">Aesthetic procedures organized</div></div>
+            <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Years in the aesthetic industry</div></div>
+            <div class="stat-card"><div class="stat-num">6+</div><div class="stat-label">International markets served</div></div>
+            <div class="stat-card"><div class="stat-num">7</div><div class="stat-label">Languages spoken or studied</div></div>
+        </div>
+    </div>
+</section>
+<section id="journey">
+    <div class="container">
+        <div class="section-label">Journey</div>
+        <h2>How I got here</h2>
+        <div class="timeline">
+            <div class="tl-item"><div class="tl-year">1990</div><div><div class="tl-title">Born in Malatya, Turkey</div><div class="tl-desc">Grew up in eastern Turkey with a curiosity for languages, history, and the wider world.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2004</div><div><div class="tl-title">Kuleli Military High School, Istanbul</div><div class="tl-desc">Enrolled at one of Turkey's most prestigious military high schools on the Bosphorus — an early grounding in discipline, leadership, and strategic thinking.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2008</div><div><div class="tl-title">Ankara University — Mekteb-i Mülkiye</div><div class="tl-desc">Studied International Relations at the Faculty of Political Science (Mülkiye), Turkey's oldest and most storied school of statecraft and diplomacy.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2012</div><div><div class="tl-title">Erasmus Exchange — Italy</div><div class="tl-desc">Moved to Italy through the Erasmus programme. Fell in love with the language, the culture, and the Mediterranean way of life — and never fully left.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2013</div><div><div class="tl-title">MBA, Università della Calabria</div><div class="tl-desc">Earned a scholarship-funded MBA in Calabria. Deep immersion in Italian business culture, Mediterranean economics, and the metallist theory of money.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2015</div><div><div class="tl-title">International Sales &amp; Trade Consulting</div><div class="tl-desc">Began consulting for Italian and Turkish firms across construction, machinery, automotive, and textiles — building commercial bridges between Turkey and Europe.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2017</div><div><div class="tl-title">Founded italyadaticaret.com</div><div class="tl-desc">Launched my own Italy–Turkey trade consultancy, offering market entry strategy, B2B matchmaking, trade fair guidance, and commercial intelligence for both markets.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2020</div><div><div class="tl-title">Medical Tourism Pivot — Estetica Istanbul</div><div class="tl-desc">Identified aesthetic tourism as the strongest bridge between Turkish medical capability and European demand. Founded Estetica Istanbul with a premium, patient-first philosophy.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2021</div><div><div class="tl-title">First Surgeon Tour in Italy</div><div class="tl-desc">Brought Dr. Akın on a physical tour through Italy — Istanbul to Milan, then Milan–Naples–Catania — establishing direct relationships with Italian patients.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2024</div><div><div class="tl-title">Featured in Vice</div><div class="tl-desc">Interviewed by Vice on Turkey's rise as a global aesthetic surgery destination, speaking about quality, regulation, and the importance of putting patients first.</div></div></div>
+            <div class="tl-item"><div class="tl-year">2026</div><div><div class="tl-title">Luxury Repositioning &amp; European Expansion</div><div class="tl-desc">Full luxury pivot — zero discounts, premium positioning, AI-powered operations. Expanding to Poland, UK, USA, Australia, Ireland. Launching hair transplant operations in Calabria.</div></div></div>
+        </div>
+    </div>
+</section>
+<section id="press">
+    <div class="container">
+        <div class="section-label">Press</div>
+        <h2>In the media</h2>
+        <a href="https://www.vice.com/en/article/plastic-surgery-in-turkey-medical-tourism/" target="_blank" class="press-card" style="display: block; text-decoration: none;">
+            <div class="press-source">Vice · August 2024</div>
+            <div class="press-title" style="color: var(--text);">How Turkey Became a Go-To Plastic Surgery Destination</div>
+            <div class="press-excerpt">"When you are dealing with so many patients, you don't focus on individual patients, you focus on the big number." — Mert Karakuzu on the importance of quality over volume in medical tourism.</div>
+        </a>
+        <a href="https://www.trustpilot.com/review/estetica.istanbul" target="_blank" class="press-card" style="display: block; text-decoration: none; margin-top: 1rem;">
+            <div class="press-source">Trustpilot</div>
+            <div class="press-title" style="color: var(--text);">Estetica Istanbul — Verified Patient Reviews</div>
+            <div class="press-excerpt">Read authentic reviews from patients who have experienced Estetica Istanbul's premium cosmetic surgery services in Turkey.</div>
+        </a>
+    </div>
+</section>
+<section id="interests">
+    <div class="container">
+        <div class="section-label">Beyond Business</div>
+        <h2>What drives me</h2>
+        <div class="interest-grid">
+            <div class="interest-item"><div class="interest-icon">📚</div><div class="interest-title">Classical Philosophy</div><div class="interest-desc">Deep reader of the Stoics, the Roman historians, and the Western philosophical canon. A private library of 170+ books spanning Epictetus to Borges.</div></div>
+            <div class="interest-item"><div class="interest-icon">🌍</div><div class="interest-title">Languages</div><div class="interest-desc">Fluent in Turkish, Italian, and English. Actively studying Latin, French, Portuguese, and Spanish — building toward full Romance language fluency.</div></div>
+            <div class="interest-item"><div class="interest-icon">🏙️</div><div class="interest-title">Motorcycles &amp; Travel</div><div class="interest-desc">Adventure riding enthusiast. From the streets of Istanbul to the mountains of Calabria — exploring the Mediterranean by two wheels.</div></div>
+        </div>
+    </div>
+</section>
+<section id="contact">
+    <div class="container">
+        <div class="section-label">Contact</div>
+        <h2>Let's connect</h2>
+        <p class="lead">Whether you're interested in working together, have a business inquiry, or just want to say hello.</p>
+        <div class="contact-links">
+            <a href="https://www.instagram.com/mertkarakuzzu/" target="_blank" class="contact-card"><div class="label">Instagram</div><div class="value">@mertkarakuzzu</div></a>
+            <a href="https://www.linkedin.com/in/mertkarakuzu/" target="_blank" class="contact-card"><div class="label">LinkedIn</div><div class="value">Mert Karakuzu</div></a>
+            <a href="https://estetica.istanbul" target="_blank" class="contact-card"><div class="label">Company</div><div class="value">estetica.istanbul</div></a>
+            <a href="mailto:mertkarakuzu@gmail.com" class="contact-card"><div class="label">Email</div><div class="value">mertkarakuzu@gmail.com</div></a>
+        </div>
+    </div>
+</section>
+<footer><p>&copy; 2026 Mert Karakuzu. Istanbul &amp; Calabria.</p></footer>
+</body>
+</html>
